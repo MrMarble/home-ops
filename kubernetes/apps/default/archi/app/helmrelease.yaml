@@ -29,11 +29,11 @@ spec:
             image:
               repository: ghcr.io/linuxcontainers/alpine
               tag: latest
-            command: ['sh', '-c']
+            command: ["sh", "-c"]
             args:
               - |
                 for url in \
-                  https://github.com/Citrinate/FreePackages/releases/latest/download/FreePackages.zip; do \
+                  https://github.com/Citrinate/FreePackages/releases/latest/download/FreePackages-V7.zip; do \
                   filename=$(basename "$url")
                   wget -O /tmp/$filename "$url" && \
                   unzip -o /tmp/$filename -d /app/plugins && \
