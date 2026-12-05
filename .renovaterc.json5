@@ -55,6 +55,13 @@
       automergeType: "branch",
       ignoreTests: true,
     },
+    {
+      description: "Jellyfin: tags are X.Y (or X.Y.Z) plus date-stamped variants; only follow the clean ones",
+      matchDatasources: ["docker"],
+      matchPackageNames: ["docker.io/jellyfin/jellyfin"],
+      versioning: "loose",
+      allowedVersions: "/^\\d{1,3}\\.\\d+(\\.\\d+)?$/",
+    },
     // Grouping rules
     {
       description: "Actions Runner Controller Group",
