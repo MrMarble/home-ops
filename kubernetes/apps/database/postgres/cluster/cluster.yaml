@@ -6,7 +6,7 @@ metadata:
   name: postgres
 spec:
   instances: 1
-  imageName: ghcr.io/tensorchord/cloudnative-vectorchord:14.18-0.3.0
+  imageName: ghcr.io/tensorchord/cloudnative-vectorchord:17.5-0.3.0
   primaryUpdateStrategy: unsupervised
   priorityClassName: databases-cluster-critical
   storage:
@@ -20,7 +20,7 @@ spec:
       - "vchord.so"
     parameters:
       max_connections: "600"
-      max_slot_wal_keep_size: 10GB
+      max_slot_wal_keep_size: "-1" # TEMPORAL para pg_upgrade (bug PG17.0-17.5); volver a 10GB
       shared_buffers: 512MB
   resources:
     requests:
@@ -37,7 +37,7 @@ spec:
       endpointURL: https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com
       # Note: serverName version needs to be incremented
       # when recovering from an existing cnpg cluster
-      serverName: &currentCluster postgres-v6
+      serverName: &currentCluster postgres-v7
       s3Credentials:
         accessKeyId:
           name: cloudnative-pg-secret
