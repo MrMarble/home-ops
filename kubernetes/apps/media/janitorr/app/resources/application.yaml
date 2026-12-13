@@ -7,10 +7,10 @@ logging:
 file-system:
   access: true
   validate-seeding: false
-  leaving-soon-dir: "/leaving-soon"
-  media-server-leaving-soon-dir: "/leaving-soon"
+  leaving-soon-dir: "/media/leaving-soon"
+  media-server-leaving-soon-dir: "/media/leaving-soon"
   from-scratch: true
-  free-space-check-dir: "/data"
+  free-space-check-dir: "/media"
 
 application:
   dry-run: false
@@ -68,9 +68,14 @@ clients:
     exclude-favorited: true
     leaving-soon-tv: "Series (Se van a borrar pronto)"
     leaving-soon-movies: "Peliculas (Se van a borrar pronto)"
-    leaving-soon-type: NONE
+    leaving-soon-type: MOVIES_AND_TV
 
   jellyseerr:
     enabled: true
     url: "http://seerr.media.svc.cluster.local"
     match-server: false
+
+  jellystat:
+    enabled: true
+    whole-tv-show: false
+    url: "http://jellystat.media.svc.cluster.local:3000"

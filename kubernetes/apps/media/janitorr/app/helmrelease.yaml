@@ -33,7 +33,7 @@ spec:
             securityContext:
               allowPrivilegeEscalation: false
               readOnlyRootFilesystem: true
-              capabilities: {drop: ["ALL"]}
+              capabilities: { drop: ["ALL"] }
     defaultPodOptions:
       securityContext:
         runAsNonRoot: true
@@ -56,10 +56,8 @@ spec:
         server: truenas.internal
         path: /mnt/torrent/data
         globalMounts:
-          - path: /data
+          - path: /media
       tmp:
         type: emptyDir
       logs:
-        type: emptyDir
-      leaving-soon:
         type: emptyDir
