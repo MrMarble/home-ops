@@ -15,3 +15,4 @@ resources:
   - ./qui/ks.yaml
   - ./brrpolice/ks.yaml
   - ./janitorr/ks.yaml
+  - ./jellystat/ks.yaml
