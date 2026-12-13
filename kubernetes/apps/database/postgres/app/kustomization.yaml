@@ -4,3 +4,4 @@ resources:
   - ./externalsecret.yaml
   - ./ocirepository.yaml
   - ./helmrelease.yaml
+  - ./plugin-barman-cloud.yaml

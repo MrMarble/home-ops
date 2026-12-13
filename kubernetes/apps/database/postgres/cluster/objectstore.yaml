@@ -1,0 +1,30 @@
+---
+# yaml-language-server: $schema=https://kubernetes-schemas.pages.dev/barmancloud.cnpg.io/objectstore_v1.json
+apiVersion: barmancloud.cnpg.io/v1
+kind: ObjectStore
+metadata:
+  name: r2
+spec:
+  # Politica de retencion: antes en Cluster.spec.backup.retentionPolicy
+  retentionPolicy: 30d
+  configuration:
+    destinationPath: s3://postgres/
+    endpointURL: https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com
+    # serverName se deja vacio a proposito: se define en el plugin del Cluster
+    wal:
+      compression: bzip2
+      maxParallel: 8
+    s3Credentials:
+      accessKeyId:
+        name: cloudnative-pg-secret
+        key: aws_access_key_id
+      secretAccessKey:
+        name: cloudnative-pg-secret
+        key: aws_secret_access_key
+  instanceSidecarConfiguration:
+    env:
+      # Compatibilidad con S3 no-AWS (Cloudflare R2)
+      - name: AWS_REQUEST_CHECKSUM_CALCULATION
+        value: when_required
+      - name: AWS_RESPONSE_CHECKSUM_VALIDATION
+        value: when_required
