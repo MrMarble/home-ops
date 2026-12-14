@@ -5,6 +5,7 @@ FLATE_PATH = '{{config_root}}/kubernetes/flux/cluster'
 [tools]
 flux2 = "latest"
 "github:home-operations/flate" = "latest"
+"github:robusta-dev/krr" = { version = "latest", asset_pattern = "krr-ubuntu-latest-*", bin = "krr" }
 helm = "latest"
 just = "latest"
 k9s = "latest"
