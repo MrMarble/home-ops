@@ -21,6 +21,7 @@ spec:
       strategy: rollback
   values:
     fullnameOverride: *app
+    priorityClassName: infra-critical
     provider: cloudflare
     env:
       - name: CF_API_TOKEN

@@ -48,6 +48,7 @@ spec:
               limits:
                 memory: 4Gi
     defaultPodOptions:
+      priorityClassName: apps-critical
       securityContext:
         supplementalGroups:
           - 568

@@ -19,6 +19,8 @@ spec:
   uninstall:
     keepHistory: false
   values:
+    global:
+      priorityClassName: infra-critical
     crds:
       enabled: true
     replicaCount: 1

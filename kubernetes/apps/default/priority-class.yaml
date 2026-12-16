@@ -1,0 +1,8 @@
+---
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: apps-critical
+description: User-facing apps that should keep running (and win scheduling) when the cluster is short on resources.
+preemptionPolicy: PreemptLowerPriority
+value: 100000

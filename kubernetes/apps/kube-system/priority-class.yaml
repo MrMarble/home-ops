@@ -1,0 +1,8 @@
+---
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: infra-critical
+description: Minimal infrastructure the critical apps need to run (secrets, certificates, ingress, DNS). Above apps, below databases and storage.
+preemptionPolicy: PreemptLowerPriority
+value: 500000000

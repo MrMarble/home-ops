@@ -11,5 +11,9 @@ spec:
   interval: 1h
   values:
     leaderElect: true
+    priorityClassName: infra-critical
     webhook:
+      priorityClassName: infra-critical
       replicaCount: 2
+    certController:
+      priorityClassName: infra-critical

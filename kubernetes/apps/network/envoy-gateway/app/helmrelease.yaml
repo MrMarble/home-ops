@@ -11,6 +11,8 @@ spec:
   values:
     global:
       imageRegistry: mirror.gcr.io
+    deployment:
+      priorityClassName: infra-critical
     config:
       envoyGateway:
         provider:

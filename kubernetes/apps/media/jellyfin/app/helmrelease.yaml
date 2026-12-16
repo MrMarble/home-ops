@@ -50,6 +50,7 @@ spec:
               limits:
                 memory: 4Gi
     defaultPodOptions:
+      priorityClassName: apps-critical
       securityContext:
         runAsNonRoot: true
         runAsUser: 1000

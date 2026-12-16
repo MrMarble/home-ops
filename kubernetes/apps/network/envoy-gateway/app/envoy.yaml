@@ -12,6 +12,8 @@ spec:
     kubernetes:
       envoyDeployment:
         replicas: 1
+        pod:
+          priorityClassName: infra-critical
         container:
           image: mirror.gcr.io/envoyproxy/envoy:v1.38.3
           resources:
