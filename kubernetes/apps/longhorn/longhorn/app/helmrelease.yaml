@@ -29,8 +29,11 @@ spec:
           sectionName: https
       hostnames:
         - longhorn.atsbhome.xyz
+    persistence:
+      defaultClassReplicaCount: 2
     defaultSettings:
       defaultLonghornStaticStorageClass: longhorn
+      defaultReplicaCount: '{"v1":"2","v2":"2"}'
       concurrentAutomaticEngineUpgradePerNodeLimit: "1"
       concurrentReplicaRebuildPerNodeLimit: "1"
       storageOverProvisioningPercentage: "100"
