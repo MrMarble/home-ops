@@ -35,7 +35,7 @@ spec:
             image:
               repository: ghcr.io/immich-app/immich-server
               # renovate: datasource=github-releases depName=immich-app/immich
-              tag: v3.4.3
+              tag: v4.0.0
             envFrom:
               - secretRef:
                   name: immich-secret
@@ -78,3 +78,8 @@ spec:
         type: emptyDir
         globalMounts:
           - path: /usr/src/app/.transformers_cache
+      # v4: ephemeral, re-downloadable data (e.g. reverse geocoding)
+      cache:
+        type: emptyDir
+        globalMounts:
+          - path: /cache
