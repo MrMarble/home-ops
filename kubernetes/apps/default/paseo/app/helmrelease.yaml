@@ -29,7 +29,7 @@ spec:
           app:
             image:
               repository: ghcr.io/mrmarble/paseo
-              tag: 0.21.1@sha256:76699b0f57416030993cc1b8001fe409d9d85b1cf1c55a8d675de11111b459c9
+              tag: 0.22.0@sha256:ef115dc5c8e4431ad328a01826eeaf812783200b78a3771e4a15e069d398204b
             env:
               TZ: Europe/Madrid
               PASEO_HOSTNAMES: "{{ .Release.Name }}.atsbhome.xyz"
