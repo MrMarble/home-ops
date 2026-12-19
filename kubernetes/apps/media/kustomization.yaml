@@ -16,3 +16,4 @@ resources:
   - ./brrpolice/ks.yaml
   - ./janitorr/ks.yaml
   - ./jellystat/ks.yaml
+  - ./kavita/ks.yaml
