@@ -33,7 +33,7 @@ spec:
             args:
               - |
                 for url in \
-                  https://github.com/Citrinate/FreePackages/releases/latest/download/FreePackages-V7.zip; do \
+                  https://github.com/Citrinate/FreePackages/releases/latest/download/FreePackages.zip; do \
                   filename=$(basename "$url")
                   wget -O /tmp/$filename "$url" && \
                   unzip -o /tmp/$filename -d /app/plugins && \
