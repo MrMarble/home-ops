@@ -80,7 +80,7 @@ spec:
     persistence:
       data:
         type: nfs
-        server: "truenas.internal"
+        server: "192.168.42.7"
         path: "/export/Archi"
         globalMounts:
           - path: /app/config
