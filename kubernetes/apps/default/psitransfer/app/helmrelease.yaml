@@ -51,10 +51,10 @@ spec:
                 memory: 64M
     defaultPodOptions:
       securityContext:
-        runAsUser: 568
-        runAsGroup: 568
+        runAsUser: 1000
+        runAsGroup: 1000
         runAsNonRoot: true
-        fsGroup: 568
+        fsGroup: 1000
         fsGroupChangePolicy: OnRootMismatch
     service:
       app:
@@ -73,8 +73,8 @@ spec:
     persistence:
       data:
         type: nfs
-        server: "truenas.internal"
-        path: "/mnt/Data/psitransfer"
+        server: "192.168.42.7"
+        path: "/export/psitransfer"
         globalMounts:
           - path: /data
             readOnly: false
