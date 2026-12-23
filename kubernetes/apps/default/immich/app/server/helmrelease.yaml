@@ -50,8 +50,10 @@ spec:
     defaultPodOptions:
       priorityClassName: apps-critical
       securityContext:
-        supplementalGroups:
-          - 568
+        runAsUser: 1000
+        runAsGroup: 1000
+        fsGroup: 1000
+        fsGroupChangePolicy: OnRootMismatch
     service:
       main:
         controller: immich-server

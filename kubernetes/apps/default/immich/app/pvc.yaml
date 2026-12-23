@@ -18,8 +18,8 @@ spec:
   accessModes: ["ReadWriteMany"]
   persistentVolumeReclaimPolicy: Retain
   nfs:
-    server: truenas.internal
-    path: /mnt/Data/Media/Photos
+    server: 192.168.42.7
+    path: /export/Immich
   mountOptions:
     - nfsvers=4.2
     - nconnect=8
