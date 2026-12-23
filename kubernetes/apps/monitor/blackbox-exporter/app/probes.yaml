@@ -12,7 +12,7 @@ spec:
   targets:
     staticConfig:
       static:
-        - truenas.internal:2049
+        - 192.168.42.7:2049
   metricRelabelings:
     - targetLabel: service
       replacement: blackbox-exporter

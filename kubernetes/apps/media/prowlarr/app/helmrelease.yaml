@@ -57,7 +57,7 @@ spec:
             securityContext:
               allowPrivilegeEscalation: false
               readOnlyRootFilesystem: true
-              capabilities: {drop: ["ALL"]}
+              capabilities: { drop: ["ALL"] }
             resources:
               requests:
                 cpu: 100m
@@ -90,7 +90,7 @@ spec:
         type: emptyDir
       media:
         type: nfs
-        server: truenas.internal
-        path: /mnt/torrent/data
+        server: 192.168.42.7
+        path: /export/torrent
         globalMounts:
           - path: /media

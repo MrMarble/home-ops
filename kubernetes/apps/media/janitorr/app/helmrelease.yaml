@@ -53,8 +53,8 @@ spec:
             readOnly: true
       data:
         type: nfs
-        server: truenas.internal
-        path: /mnt/torrent/data
+        server: 192.168.42.7
+        path: /export/torrent
         globalMounts:
           - path: /media
       tmp:
