@@ -19,7 +19,7 @@ spec:
   persistentVolumeReclaimPolicy: Retain
   nfs:
     server: 192.168.42.7
-    path: /export/Immich
+    path: /Immich
   mountOptions:
     - nfsvers=4.2
     - nconnect=8
