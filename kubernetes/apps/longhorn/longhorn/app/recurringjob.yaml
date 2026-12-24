@@ -1,0 +1,15 @@
+---
+# yaml-language-server: $schema=https://kubernetes-schemas.pages.dev/longhorn.io/recurringjob_v1beta2.json
+apiVersion: longhorn.io/v1beta2
+kind: RecurringJob
+metadata:
+  name: backup-daily
+spec:
+  name: backup-daily
+  task: backup
+  cron: "0 3 * * *"
+  retain: 7
+  concurrency: 2
+  # El grupo "default" aplica a los volumenes sin otros recurring jobs asignados.
+  groups:
+    - default

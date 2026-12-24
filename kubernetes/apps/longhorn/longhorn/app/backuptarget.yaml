@@ -1,0 +1,11 @@
+---
+# yaml-language-server: $schema=https://kubernetes-schemas.pages.dev/longhorn.io/backuptarget_v1beta2.json
+apiVersion: longhorn.io/v1beta2
+kind: BackupTarget
+metadata:
+  name: default
+spec:
+  # NFSv4: la ruta es relativa a la raiz de exports de OMV (/export), sin prefijo.
+  backupTargetURL: nfs://192.168.42.7:/longhorn-backup
+  credentialSecret: ""
+  pollInterval: 5m0s
