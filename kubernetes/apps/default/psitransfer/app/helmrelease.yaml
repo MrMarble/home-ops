@@ -28,7 +28,7 @@ spec:
           app:
             image:
               repository: docker.io/psitrax/psitransfer
-              tag: v2.4.6@sha256:382ec8700be82dc348f47d2a20da7557ff106cdcb7614a234eafb2ee301c3efe
+              tag: v2.4.8@sha256:36efbaa5b41154e2212a7035cd3f656ff2a74a15195fef0f2b0d1a8cdaa1a07c
             env:
               TZ: Europe/Madrid
             envFrom:
